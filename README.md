@@ -1,197 +1,42 @@
-### I'm Hin Chi (Haley) Kwok! Hello World from 🌏 22.3193° 114.1694° 👋
+# Hin Chi (Haley) Kwok
 
-<!-- <div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>   -->
+PhD student in Computer Science at Vanderbilt University. I work with the [Health Information Privacy Laboratory](https://www.vumc.org/dbmi/health-information-privacy-laboratory) and [Vanderbilt University Medical Center](https://www.vumc.org/main/home) on reliable, privacy-aware AI for healthcare.
 
-<!-- <p align="center"> :octocat: <b><a href="https://haleykwok.github.io">Website</a> / <a href="https://www.brennanbrown.ca/resume.pdf">Resume</a> / <a href="https://www.brennanbrown.ca/project">Projects</a></b> :octocat: </p> -->
+[Website](https://hinchi-kwok.com) · [Publications](https://hinchi-kwok.com/#publications) · [Google Scholar](https://scholar.google.com/citations?user=BmEQtO4AAAAJ) · [LinkedIn](https://www.linkedin.com/in/hin-chi-kwok/) · [Email](mailto:hin.chi.h.kwok@vanderbilt.edu)
 
-<!--
-**HaleyKwok/HaleyKwok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Research
 
-Here are some ideas to get you started:
+- **Clinical AI agents:** Failure-driven evaluation of DischargeWatch on unseen discharge cases.
+- **Medical LLM privacy:** Coauthored MedPriv-Bench (EMNLP 2026), evaluating privacy and answer quality in medical question answering.
+- **Mental health support:** Led work on EmoBot, an explainable risk-triage framework for Cantonese-speaking youth.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-- 🌱 &nbsp; Enthusiast for cognitive formation in Human and Machines.
-- ☕ &nbsp; I believe, a perfect cup of coffee can be the ultimate solution for any stress.
--->
-  
-### 👩🏻‍💻 About Me
+## Publications
 
-- 🤔 &nbsp; Exploring new technologies and developing solutions and quick hacks in Trustworthy AI.
-- 🎓 &nbsp; A first-year PhD Student @Vanderbilt, Prev. @HKPolyU, Exchange/Internship @MIT HK @UCB @McGill @Polymontreal @SJTU.
-- ✍️ &nbsp; The meaning of life is to create an irreplaceable and unique value via "Curiousity, Challenge, Change". We're here to put a dent in the universe.
+- **Journal article:** X. Feng, **H. C. Kwok**, et al. “Exploring the Narratives of Patients With Cancer Using Large Language Models: Topic Modeling and Social Network Analysis.” *Journal of Medical Internet Research*, 2026.
+- **Conference papers:** S. Guan, Y. Zhai, **H. C. Kwok**, et al. “MedPriv-Bench: Benchmarking the Privacy-Utility Trade-off of Large Language Models in Medical Open-End Question Answering.” *EMNLP*, 2026; N. Ahmed, **H. C. Kwok**, et al. “SMATCH-M-LLM: Semantic Similarity in Metamodel Matching With Large Language Models.” *MSR*, 2025.
+- **Conference contributions and preprints:** [Full list and citations](https://hinchi-kwok.com/#publications).
 
+## Research and internships
 
-###  🛠 Tech Stack
+- **Current:** Graduate Student Research Assistant, Health Information Privacy Laboratory and Vanderbilt University Medical Center · Nashville, TN · 2026–present.
+- **Previous research appointments:** PolyU Centre for Smart Health (2025–2026) and PolyU Group for Risk, Reliability, and Resilience Informatics (2024–2025) · Hong Kong.
+- **Research internships:** Polytechnique Montréal, Nexa Speech and UC Berkeley, McGill University, and MIT Hong Kong Innovation Node.
+- **Industry internships:** Synergies Intelligent Systems and Rimble.
 
-- 💻 &nbsp; Python | C++  
-- 🌐 &nbsp; HTML | CSS | JavaScript | ASP.NET | Hexo | Flask
-- 🛢 &nbsp; SQL | Xampp 
-- 🔧 &nbsp; Jupyter Notebook | PyCharm | Visual Studio code | IntelliJ IDEA | Postman
-- ⚙️ &nbsp; Arduino | 3D Printing | Welding | CNC
+[Full experience with dates and locations](https://hinchi-kwok.com/#experience)
 
+## Projects
 
-### 🕚 Project that I've done
+- [SMATCH-M-LLM](https://hinchi-kwok.com/project/smatchllm/) — language models for metamodel matching.
+- [Multi-agent conversation system](https://hinchi-kwok.com/project/articlechatbot/) — real-time human-AI conversations.
+- [University Health Services analysis](https://hinchi-kwok.com/project/healthcare/) — scheduling and queue management.
+- [lighTag UWB positioning system](https://hinchi-kwok.com/project/positioning/) — indoor localization.
+- [Petronus spherical robot](https://hinchi-kwok.com/project/sphericalrobots/) — robotics and IoT for pet care.
 
-<div align="center">
-  <b></b>
-</div>
-<table align="center">
-  <tbody>
-    <tr align="center" valign="bottom">
-      <td>
-        <b>Arduino/Positioning/Control</b>
-      </td>
-<!--        -->
-      <td>
-        <b>Robotics</b>
-      </td>
-      <!--        -->
-      <td>
-        <b>Web and Software Development</b>
-      </td>
-<!--        -->      
-      <td>
-        <b>Management System</b>
-      </td>
-  <!--        -->    
-      <td>
-        <b>Data Science and Analytics</b>
-      </td>
-  <!--        -->    
-      <td>
-        <b>Artifical Intelligence</b>
-      </td>
-  <!--        -->  
-    </tr>
-    <tr valign="top">
-  <!--        -->    
-      <td>
-        <ul>
-            <li><a href="https://github.com/lighTag-UWB/lighTag">lighTag-UWB @MIT(HK)</a></li>
-            <li><a href="https://github.com/HaleyKwok/Spherical_Robot">Spherical Robot @PolyU</a></li>
-      </ul>
-      </td>
-    <!--        -->  
-      <td>
-        <ul>
-          <li><a href="https://github.com/HaleyKwok/Python_Libraries_for_RoboDK">Python Libraries for RoboDK</a></li>
-          <li><a href="https://www.hkictawards.hk/award_en.php?year=2022&aid=8">Mutual Cognitive Human-Robot Collaborative Manufacturing Systems @PolyU</a</li>
-          <li><a href="http://ca.hkie.org.hk/en_it_events_inside_Upcoming.aspx?EventID=617&TypeName=Events%20/%20Activities">A Meta-Reinforcement Learning Based Control Approach for Assisting Human-Robot Collaboration in Personalized Production @PolyU</a></li>
-        </ul>
-      </td>
- <!--        -->       
-      <td>
-        <ul>
-          <li><a href="https://hinchi-kwok.com">My Personal Website</a></li>
-          <li><a href="https://github.com/POLYU-COMP3421/Quizlet-survey-system">Interative Polling and Survey System @PolyU</a></li>
-          <li><a href="https://rimble.io/">Esports Analytics @Rimble</a></li>
-          <li><a href="https://github.com/HaleyKwok/ISE2001_Enterprise_Computing">Enterprise Computing @PolyU</a></li>
-        </ul>
-      </td>
-<!--         <ul>
-          <li><b>Management System</b></li>
-        </ul> -->
-       <td>
-        <ul>
-          <li><a href="https://github.com/HaleyKwok/Library_Management_System_Project">Library Management System Project @PolyU</a></li>
-          <li><a href="https://github.com/HaleyKwok/University-Academic-Management-System">University Academic Management System @UCB</a></li>
-          <li><a href="https://github.com/HaleyKwok/ISE2001_Enterprise_Computing">Enterprise Computing @PolyU</a></li>
-        </ul>
-       </td>     
-<!--       
-        </ul>
-        </ul>
-          <li><b>Python Exercise</b></li> -->
-       <td>
-        <ul>
-          <li><a href="https://github.com/HaleyKwok/Healthcare-analytics">University Health Services (UHS) Analysis @UCB</a></li>
-          <li><a href="https://github.com/HaleyKwok/Python_Libraries_for_Data_Analytics/tree/main/Bengaluru_House_Price_Project">Bengaluru House Price Project</a></li>
-          <li><a href = "https://github.com/HaleyKwok/Python_Libraries_for_Data_Analytics">Python Libraries for Data Analytics</a></li>
-          <li><a href= "https://github.com/HaleyKwok/The_Patchwork_Quilt_of_Python">The Patchwork Quilt of Python</a></li>
-          <li><a href= "https://github.com/HaleyKwok/Python_Practice">Python Practice</a></li>
-        </ul>
-      </td>
- <!--        -->     
-      <td>
-        <ul>
-          <li><a href="https://github.com/Nexa-speech">Building a Multi-Agent System for Real-Time Conversations Between Humans and Als @NexaSpeech</a></li>
-          <li><a href = "https://www.synergies.ai/">Object segmentation @Synergy Intelligent Systems</a></li>
-          <li><a href = "https://github.com/HaleyKwok/Python_Libraries_for_ML">Python Libraries for ML</a></li>
-      </ul>
-      </td>
-    <!--        -->  
-    </tr>
-  </tbody>
-</table>
+[More projects](https://hinchi-kwok.com/#projects)
 
+## Awards
 
----
+Innovation and Technology Scholarship; APICTA Student-Tertiary Technology Award; Hong Kong ICT Student Innovation Gold and Grand Awards; Mitacs Globalink Scholarship; HKSAR Government Scholarship.
 
-### 📈 Github Stats  
-
-<!-- <div align="center"><img align="center" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=haleykwok&&show_icons=true&theme=dark" alt="HaleyKwok's Github Stats" align="center" /> -->
-  
-<!-- <div align="center"><img align="center" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=haleykwok&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" alt="HaleyKwok's Github Stats" align="center" /> -->
-</div>  
-<br/>
-<div align="center"><img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=haleykwok&layout=compact&exclude_repo=sumy7.github.io&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515" align="center" />
-</div>  
-<br/>  
-
-
-<!-- [![Readme Card](https://github-readme-stats.vercel.app/api?username=haleykwok&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=haleykwok&layout=compact&exclude_repo=sumy7.github.io&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)](https://github.com/anuraghazra/github-readme-stats)
- -->
-
----
-
-### 🤝🏻 Connect with Me 
-
-<p align="center">
-<!-- &nbsp; <a href="https://twitter.com/_souvik_guria" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/twitter.png" width="50" /></a>   -->
-<!-- &nbsp; <a href="https://www.instagram.com/haleyk.11/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/instagram-new.png" width="50" /></a>  
-&nbsp; <a href="https://www.linkedin.com/in/haley-kwok-4076a8254/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/linkedin.png" width="50" /></a>
-&nbsp; <a href="mailto:kwokhinchi@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/gmail.png"  width="50" /></a>
-</p>
- -->
-
-<div align="center">
-<a href="https://github.com/haleykwok" target="_blank">
-<img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt=github style="margin-bottom: 5px;" />
-</a>
-  
-<a href="https://dev.to/haleykwok" target="_blank">
-<img src="https://img.shields.io/badge/dev.to-%2308090A.svg?&style=for-the-badge&logo=dev.to&logoColor=white" alt=devto style="margin-bottom: 5px;" />
-</a>
-  
-<a href="https://www.linkedin.com/in/hin-chi-kwok/" target="_blank">
-<img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt=linkedin style="margin-bottom: 5px;" />
-</a>
-
-<a href="https://www.instagram.com/haley.hck/" target="_blank">
-<img src="https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white" alt=instagram style="margin-bottom: 5px;" />
-</a>  
-
-</div>  
-
-<div align="center">
-<a href="https://www.buymeacoffee.com/kwokhinchi" target="_blank" style="display: inline-block;">
-<img src="https://img.shields.io/badge/-Buy%20Me%20A%20Coffee-FF813F?style=flat&logo=buy-me-a-coffee&logoColor=ffffff&link=https://www.buymeacoffee.com/kwokhinchi" align="center"/>
-</a>
-</div>
-
-
-<!--   
-[![Buy Me A Coffee](https://img.shields.io/badge/-Buy%20Me%20A%20Coffee-FF813F?style=flat&logo=buy-me-a-coffee&logoColor=ffffff&link=https://www.buymeacoffee.com/kwokhinchi)](https://www.buymeacoffee.com/kwokhinchi) -->
-
-:star: From [@HaleyKwok](https://github.com/haleykwok)
+[Full awards list](https://hinchi-kwok.com/#awards)
